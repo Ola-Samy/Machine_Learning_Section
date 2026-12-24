@@ -1,0 +1,9 @@
+message,label
+"free offer",Spam
+"free",Spam
+"free offer",Spam
+"offer",Spam
+"",Ham
+"free",Ham
+"",Ham
+"offer",Ham
